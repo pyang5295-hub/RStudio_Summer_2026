@@ -1,0 +1,10 @@
+load("/Users/pingy./Desktop/Summer_2026_R/Data/Lecture2_objects.RData")
+x
+y
+load("/Users/pingy./Desktop/Summer_2026_R/Data/Lecture2_objects.RData")
+x
+y
+x * y
+load("/Users/pingy./Desktop/Summer_2026_R/Data/Lecture2_objects.RData")
+x
+y

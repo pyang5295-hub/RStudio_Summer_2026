@@ -1,0 +1,4 @@
+"0","knitr::opts_chunk$set(root.dir = here::here(), echo = TRUE, warning = FALSE, message = FALSE)
+"
+"2","Error in loadNamespace(x) : there is no package called ‘here’
+"

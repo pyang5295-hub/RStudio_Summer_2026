@@ -1,0 +1,32 @@
+{
+    "id": "99E105E4",
+    "path": "~/Desktop/Summer_2026_R/Scripts/notes-9.Rmd",
+    "project_path": "Scripts/notes-9.Rmd",
+    "type": "r_markdown",
+    "hash": "3427123221",
+    "contents": "",
+    "dirty": false,
+    "created": 1785171469743.0,
+    "source_on_save": false,
+    "relative_order": 1,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "56,67",
+        "scrollLine": "49",
+        "rmdVisualMode": "false",
+        "rmdVisualCollapsedChunks": "",
+        "rmdVisualModeLocation": "4012:1934.4000244140625",
+        "rmdVisualWrapConfigured": "true",
+        "docOutlineVisible": "1",
+        "last_setup_crc32": "4d0cf3173498dce0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1785176043,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1785176043432,
+    "read_only": false,
+    "read_only_alternatives": []
+}
