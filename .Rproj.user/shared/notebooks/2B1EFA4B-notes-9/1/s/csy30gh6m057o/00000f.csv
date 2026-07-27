@@ -1,8 +1,0 @@
-"0","# echo=TRUE means: show this code in the final document"
-"0","# eval=TRUE means: actually run this code"
-"0","summary_stat <- mean(c(1, 2, 3, 4, 5))"
-"0","summary_stat"
-"1","[1]"
-"1"," 3"
-"1","
-"
